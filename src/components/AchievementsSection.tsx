@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { Award, CheckCircle2, Lock, RotateCcw } from 'lucide-react';
+import badgeMasterImg from '../assets/images/badge_algorithm_master_1796797728579.jpg';
 import { BADGES } from '../data/gamesData';
 import { StudentProgress } from '../types/curriculum';
 
@@ -8,7 +9,7 @@ interface AchievementsSectionProps {
   onResetProgress: () => void;
 }
 
-const BADGE_ARTWORK_PATH = '/src/assets/images/badge_algorithm_master_1796797728579.jpg';
+const BADGE_ARTWORK_PATH = badgeMasterImg;
 
 export const AchievementsSection: React.FC<AchievementsSectionProps> = ({
   progress,

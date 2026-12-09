@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { ArrowRight, Compass, Cpu, Puzzle, Trophy } from 'lucide-react';
+import heroWorkshopImg from '../assets/images/hero_coding_workshop_1796797727917.jpg';
 import { StudentProgress } from '../types/curriculum';
 
 interface HeroSectionProps {
@@ -8,7 +9,7 @@ interface HeroSectionProps {
   onOpenLessons: () => void;
 }
 
-const HERO_IMAGE_PATH = '/src/assets/images/hero_coding_workshop_1796797727917.jpg';
+const HERO_IMAGE_PATH = heroWorkshopImg;
 
 export const HeroSection: React.FC<HeroSectionProps> = ({
   progress,

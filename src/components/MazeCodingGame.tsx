@@ -18,6 +18,7 @@ import {
   Volume2,
   VolumeX,
 } from 'lucide-react';
+import mascotRoboImg from '../assets/images/mascot_robo_explorer_1796797728637.jpg';
 import { MAZE_LEVELS } from '../data/gamesData';
 import { BasicCommand, Direction, GridCoord, ProgramBlock } from '../types/curriculum';
 import { soundFX } from '../utils/sound';
@@ -35,7 +36,7 @@ interface FlattenedStep {
   parentRepeatId?: string;
 }
 
-const MASCOT_PATH = '/src/assets/images/mascot_robo_explorer_1796797728637.jpg';
+const MASCOT_PATH = mascotRoboImg;
 
 const DIR_ROTATION: Record<Direction, number> = {
   N: 0,
