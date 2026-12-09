@@ -1,0 +1,6 @@
+{
+  "name": "KodAtölye 5",
+  "description": "5. sınıf bilişim teknolojileri ve yazılım geliştirme dersi için eğlenceli kodlama, algoritma, blok programlama, ikili sayı sistemi ve mantık bulmacaları platformu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
